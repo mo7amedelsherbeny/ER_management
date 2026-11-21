@@ -21,7 +21,7 @@ namespace ER_management
         {
             // wating_list_panel.Dock = DockStyle.Fill;
             // wating_list_panel.Show();
-            examination_room_panal.Hide();
+            //examination_room_panal.Hide();
             // panelDepartments.Hide();
         }
 
@@ -29,7 +29,7 @@ namespace ER_management
         {
             // panelDepartments.Dock = DockStyle.Fill;
             // panelDepartments.Show();
-            examination_room_panal.Hide();
+          //  examination_room_panal.Hide();
             // wating_list_panel.Hide();
         }
 
@@ -55,7 +55,7 @@ namespace ER_management
 
         private void emergency_doctor_Load(object sender, EventArgs e)
         {
-            examination_room_panal.Visible = false;
+           // examination_room_panal.Visible = false;
             // wating_list_panel.Visible = false;
             // panelDepartments.Visible = false;
         }
@@ -70,10 +70,15 @@ namespace ER_management
 
         private void Examination_room_Click(object sender, EventArgs e)
         {
-            examination_room_panal.Dock = DockStyle.Fill;
-            examination_room_panal.Show();
+           // examination_room_panal.Dock = DockStyle.Fill;
+            //examination_room_panal.Show();
             // wating_list_panel.Hide();
             // panelDepartments.Hide();
+        }
+
+        private void bunifuGradientPanel1_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 
