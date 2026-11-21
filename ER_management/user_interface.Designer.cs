@@ -33,6 +33,7 @@
             this.bunifuCustomLabel2 = new Bunifu.Framework.UI.BunifuCustomLabel();
             this.bunifuCustomLabel3 = new Bunifu.Framework.UI.BunifuCustomLabel();
             this.bunifuCustomTextbox1 = new WindowsFormsControlLibrary1.BunifuCustomTextbox();
+            this.button_Logout = new Bunifu.Framework.UI.BunifuThinButton2();
             this.hide_password = new Bunifu.Framework.UI.BunifuImageButton();
             this.show_password = new Bunifu.Framework.UI.BunifuImageButton();
             this.bunifuImageButton2 = new Bunifu.Framework.UI.BunifuImageButton();
@@ -40,7 +41,6 @@
             this.button_Login = new Bunifu.Framework.UI.BunifuThinButton2();
             this.bunifuGradientPanel1 = new Bunifu.Framework.UI.BunifuGradientPanel();
             this.bunifuCustomLabel1 = new Bunifu.Framework.UI.BunifuCustomLabel();
-            this.button_Logout = new Bunifu.Framework.UI.BunifuThinButton2();
             ((System.ComponentModel.ISupportInitialize)(this.hide_password)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.show_password)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.bunifuImageButton2)).BeginInit();
@@ -50,6 +50,7 @@
             // 
             // comboBox1
             // 
+            this.comboBox1.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.comboBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.comboBox1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(10)))), ((int)(((byte)(78)))), ((int)(((byte)(76)))));
             this.comboBox1.FormattingEnabled = true;
@@ -58,9 +59,9 @@
             this.comboBox1.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.comboBox1.Size = new System.Drawing.Size(277, 37);
             this.comboBox1.TabIndex = 1;
-            this.comboBox1.Text = "اختر  الموظف";
             this.comboBox1.SelectedIndexChanged += new System.EventHandler(this.comboBox1_SelectedIndexChanged);
             this.comboBox1.Enter += new System.EventHandler(this.comboBox1_Enter);
+            this.comboBox1.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.comboBox1_KeyPress);
             this.comboBox1.Leave += new System.EventHandler(this.comboBox1_Leave);
             // 
             // bunifuCustomLabel2
@@ -96,8 +97,35 @@
             this.bunifuCustomTextbox1.Size = new System.Drawing.Size(277, 35);
             this.bunifuCustomTextbox1.TabIndex = 4;
             this.bunifuCustomTextbox1.Text = "اكتب الرقم السري";
+            this.bunifuCustomTextbox1.TextChanged += new System.EventHandler(this.bunifuCustomTextbox1_TextChanged);
             this.bunifuCustomTextbox1.Enter += new System.EventHandler(this.bunifuCustomTextbox1_Enter);
             this.bunifuCustomTextbox1.Leave += new System.EventHandler(this.bunifuCustomTextbox1_Leave);
+            // 
+            // button_Logout
+            // 
+            this.button_Logout.ActiveBorderThickness = 1;
+            this.button_Logout.ActiveCornerRadius = 20;
+            this.button_Logout.ActiveFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(10)))), ((int)(((byte)(78)))), ((int)(((byte)(76)))));
+            this.button_Logout.ActiveForecolor = System.Drawing.Color.White;
+            this.button_Logout.ActiveLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(105)))), ((int)(((byte)(102)))));
+            this.button_Logout.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(245)))), ((int)(((byte)(246)))));
+            this.button_Logout.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("button_Logout.BackgroundImage")));
+            this.button_Logout.ButtonText = "خروج";
+            this.button_Logout.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.button_Logout.Font = new System.Drawing.Font("Century Gothic", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button_Logout.ForeColor = System.Drawing.Color.Transparent;
+            this.button_Logout.IdleBorderThickness = 1;
+            this.button_Logout.IdleCornerRadius = 20;
+            this.button_Logout.IdleFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(52)))), ((int)(((byte)(51)))));
+            this.button_Logout.IdleForecolor = System.Drawing.Color.White;
+            this.button_Logout.IdleLineColor = System.Drawing.Color.White;
+            this.button_Logout.Location = new System.Drawing.Point(85, 352);
+            this.button_Logout.Margin = new System.Windows.Forms.Padding(5);
+            this.button_Logout.Name = "button_Logout";
+            this.button_Logout.Size = new System.Drawing.Size(179, 61);
+            this.button_Logout.TabIndex = 10;
+            this.button_Logout.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.button_Logout.Click += new System.EventHandler(this.button_Logout_Click);
             // 
             // hide_password
             // 
@@ -106,7 +134,7 @@
             this.hide_password.ImageActive = null;
             this.hide_password.Location = new System.Drawing.Point(118, 262);
             this.hide_password.Name = "hide_password";
-            this.hide_password.Size = new System.Drawing.Size(54, 37);
+            this.hide_password.Size = new System.Drawing.Size(54, 39);
             this.hide_password.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.hide_password.TabIndex = 9;
             this.hide_password.TabStop = false;
@@ -161,7 +189,7 @@
             this.button_Login.ActiveCornerRadius = 20;
             this.button_Login.ActiveFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(10)))), ((int)(((byte)(78)))), ((int)(((byte)(76)))));
             this.button_Login.ActiveForecolor = System.Drawing.Color.White;
-            this.button_Login.ActiveLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(105)))), ((int)(((byte)(102)))));
+            this.button_Login.ActiveLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
             this.button_Login.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(245)))), ((int)(((byte)(246)))));
             this.button_Login.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("button_Login.BackgroundImage")));
             this.button_Login.ButtonText = "تسجيل الدخول ";
@@ -208,32 +236,6 @@
             this.bunifuCustomLabel1.Size = new System.Drawing.Size(559, 55);
             this.bunifuCustomLabel1.TabIndex = 0;
             this.bunifuCustomLabel1.Text = "ER_Management - Login";
-            // 
-            // button_Logout
-            // 
-            this.button_Logout.ActiveBorderThickness = 1;
-            this.button_Logout.ActiveCornerRadius = 20;
-            this.button_Logout.ActiveFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(10)))), ((int)(((byte)(78)))), ((int)(((byte)(76)))));
-            this.button_Logout.ActiveForecolor = System.Drawing.Color.White;
-            this.button_Logout.ActiveLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(105)))), ((int)(((byte)(102)))));
-            this.button_Logout.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(245)))), ((int)(((byte)(246)))));
-            this.button_Logout.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("button_Logout.BackgroundImage")));
-            this.button_Logout.ButtonText = "خروج";
-            this.button_Logout.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.button_Logout.Font = new System.Drawing.Font("Century Gothic", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button_Logout.ForeColor = System.Drawing.Color.Transparent;
-            this.button_Logout.IdleBorderThickness = 1;
-            this.button_Logout.IdleCornerRadius = 20;
-            this.button_Logout.IdleFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(52)))), ((int)(((byte)(51)))));
-            this.button_Logout.IdleForecolor = System.Drawing.Color.White;
-            this.button_Logout.IdleLineColor = System.Drawing.Color.White;
-            this.button_Logout.Location = new System.Drawing.Point(85, 352);
-            this.button_Logout.Margin = new System.Windows.Forms.Padding(5);
-            this.button_Logout.Name = "button_Logout";
-            this.button_Logout.Size = new System.Drawing.Size(179, 61);
-            this.button_Logout.TabIndex = 10;
-            this.button_Logout.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.button_Logout.Click += new System.EventHandler(this.button_Logout_Click);
             // 
             // user_interface
             // 

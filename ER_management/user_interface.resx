@@ -118,6 +118,24 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="button_Logout.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAALMAAAA9CAYAAADmrlhbAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKqSURBVHhe7d09aBRBFMDxVJaWdpaWVmqhICgEbUxlGkMK
+        A6JYpFLQBNSAqQVBFC2VoIVglyrE4oqANiZVSKcI53Efu3sfu3sYePJG7pLbUZIqt/P4D/ya3NxV/xxz
+        U+yb6PRSASyYKP4BCBUxwwxihhnEDDOIGWYcGHOW96WVJNKMY2n3esJiHeXS5rS9ZpJI3u9LN828Rg+M
+        Oc37Enc6slqpyOzigkzeuS2npqbk2NkzwJHR5rS96fv35OPamkTtttfqf2PW8vU/YWNrS05eveJ9ODBO
+        Jy5fkk/r667R4rf0SMz6YiOO5O7ysvchQJlcm5+Xn7Wa9PYFPRKz1k7ICIUeP7RZL2Y9I+vRovgGoMxe
+        fHgvSac7GrP+2OOMjNAcv3Bevler0suyvzHrlYf+UixuBELw5NVLd4XnYtY7PL36KG4CQnBu5oa7snMx
+        6xHj9PR1bxMQAj1q/N7d3Ttm6P1dcRMQCl0uZl3FF4GQEDPMIGaYQcwwg5hhBjHDDGKGGcQMM4gZZhAz
+        zCBmmEHMMIOYYQYxwwxihhnEDDOIGWYQM8wgZphBzDCDmGEGMcMMYoYZxAwziBlmEDPMIGaYQcwwYxiz
+        PkFRn6RY3ACEYhizPqiZsWgI2TBmHXKi03uKG4AQ6LPF9RnjLuZulsnzlRVvExCCW0tLEg+enK+z1KqN
+        OudmBOnz1y9uLLaLWbWStjx799bbCJTZ3ONHUo8if6hlrdmUi3M3vTcAZaSj/hpRNBw7PBKzzlL78avK
+        sB6Unoa8ubMjaZ77E1oH0ix387OfvnntfQBQBjMPH7hv5P0h/zPmAZ2r9m172/1SZHIrxk2noc0uLshq
+        pSL11t7R4lAxKy1frzz0+MFijXPpeL9Wkrhbi2Knh4oZCAkxwwxihhnEDDOIGWb8Aad1LqzHOKx3AAAA
+        AElFTkSuQmCC
+</value>
+  </data>
   <data name="button_Login.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAAMgAAAA9CAYAAADoByY0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
@@ -142,24 +160,6 @@
         iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
         YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAAaSURBVChTY2AzMf5PDGZAF8CFRxXixUQrBABS9Y4xbnSA
         UwAAAABJRU5ErkJggg==
-</value>
-  </data>
-  <data name="button_Logout.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAALMAAAA9CAYAAADmrlhbAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKqSURBVHhe7d09aBRBFMDxVJaWdpaWVmqhICgEbUxlGkMK
-        A6JYpFLQBNSAqQVBFC2VoIVglyrE4oqANiZVSKcI53Efu3sfu3sYePJG7pLbUZIqt/P4D/ya3NxV/xxz
-        U+yb6PRSASyYKP4BCBUxwwxihhnEDDOIGWYcGHOW96WVJNKMY2n3esJiHeXS5rS9ZpJI3u9LN828Rg+M
-        Oc37Enc6slqpyOzigkzeuS2npqbk2NkzwJHR5rS96fv35OPamkTtttfqf2PW8vU/YWNrS05eveJ9ODBO
-        Jy5fkk/r667R4rf0SMz6YiOO5O7ysvchQJlcm5+Xn7Wa9PYFPRKz1k7ICIUeP7RZL2Y9I+vRovgGoMxe
-        fHgvSac7GrP+2OOMjNAcv3Bevler0suyvzHrlYf+UixuBELw5NVLd4XnYtY7PL36KG4CQnBu5oa7snMx
-        6xHj9PR1bxMQAj1q/N7d3Ttm6P1dcRMQCl0uZl3FF4GQEDPMIGaYQcwwg5hhBjHDDGKGGcQMM4gZZhAz
-        zCBmmEHMMIOYYQYxwwxihhnEDDOIGWYQM8wgZphBzDCDmGEGMcMMYoYZxAwziBlmEDPMIGaYQcwwYxiz
-        PkFRn6RY3ACEYhizPqiZsWgI2TBmHXKi03uKG4AQ6LPF9RnjLuZulsnzlRVvExCCW0tLEg+enK+z1KqN
-        OudmBOnz1y9uLLaLWbWStjx799bbCJTZ3ONHUo8if6hlrdmUi3M3vTcAZaSj/hpRNBw7PBKzzlL78avK
-        sB6Unoa8ubMjaZ77E1oH0ix387OfvnntfQBQBjMPH7hv5P0h/zPmAZ2r9m172/1SZHIrxk2noc0uLshq
-        pSL11t7R4lAxKy1frzz0+MFijXPpeL9Wkrhbi2Knh4oZCAkxwwxihhnEDDOIGWb8Aad1LqzHOKx3AAAA
-        AElFTkSuQmCC
 </value>
   </data>
 </root>
