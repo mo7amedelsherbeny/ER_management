@@ -58,11 +58,11 @@
     <Compile Include="emergency_doctor.Designer.cs">
       <DependentUpon>emergency_doctor.cs</DependentUpon>
     </Compile>
-    <Compile Include="admin_interface.cs">
+    <Compile Include="pharmacy.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="admin_interface.Designer.cs">
-      <DependentUpon>admin_interface.cs</DependentUpon>
+    <Compile Include="pharmacy.Designer.cs">
+      <DependentUpon>pharmacy.cs</DependentUpon>
     </Compile>
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
@@ -79,6 +79,9 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="emergency_doctor.resx">
       <DependentUpon>emergency_doctor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="pharmacy.resx">
+      <DependentUpon>pharmacy.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="user_interface.resx">
       <DependentUpon>user_interface.cs</DependentUpon>

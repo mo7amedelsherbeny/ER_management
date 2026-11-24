@@ -16,7 +16,7 @@ namespace ER_management
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new emergency_doctor());
+            Application.Run(new user_interface());
         }
     }
 }

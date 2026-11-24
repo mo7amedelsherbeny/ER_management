@@ -161,24 +161,25 @@ namespace ER_management
                             Properties.Settings.Default.Save();
 
                             MessageBox.Show("تم تسجيل الدخول بنجاح - الصلاحية: " + role.ToString());
-                            if (role.ToString() == "Emergency Doctor")
+                            if (role.ToString() == "doctor")
                             {
                                 emergency_doctor emergency_Doctor = new emergency_doctor();
                                 emergency_Doctor.FormClosed += (s, args) => Application.Exit();
                                 emergency_Doctor.Show();
                                 this.Hide();
                             }
-                            if (role.ToString() == "admin")
+                            /*if (role.ToString() == "admin")
                             {
                                 admin_interface admin_Interface = new admin_interface();
                                admin_Interface.FormClosed += (s, args) => Application.Exit();
                                 admin_Interface.Show();
                                 this.Hide();
-                            }
+                            
                         }
                         else
                         {
                             MessageBox.Show("الرقم السري غير صحيح");
+                        }*/
                         }
                     }
                 }

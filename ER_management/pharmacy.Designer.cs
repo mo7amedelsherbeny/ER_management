@@ -1,6 +1,6 @@
 ﻿namespace ER_management
 {
-    partial class admin_interface
+    partial class pharmacy
     {
         /// <summary>
         /// Required designer variable.
@@ -28,10 +28,17 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            this.SuspendLayout();
+            // 
+            // pharmacy
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Text = "Form1";
+            this.ClientSize = new System.Drawing.Size(1350, 743);
+            this.Name = "pharmacy";
+            this.Text = "pharmacy";
+            this.ResumeLayout(false);
+
         }
 
         #endregion

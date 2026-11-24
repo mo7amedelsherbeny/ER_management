@@ -10,11 +10,16 @@ using System.Windows.Forms;
 
 namespace ER_management
 {
-    public partial class admin_interface : Form
+    public partial class pharmacy : Form
     {
-        public admin_interface()
+        public pharmacy()
         {
             InitializeComponent();
+        }
+
+        private void tableLayoutPanel1_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }
