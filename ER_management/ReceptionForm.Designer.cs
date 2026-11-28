@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ReceptionForm));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             this.bunifuGradientPanel1 = new Bunifu.Framework.UI.BunifuGradientPanel();
             this.bunifuThinButton22 = new Bunifu.Framework.UI.BunifuThinButton2();
             this.bunifuThinButton21 = new Bunifu.Framework.UI.BunifuThinButton2();
@@ -241,6 +241,7 @@
             this.Examination_room.Size = new System.Drawing.Size(250, 113);
             this.Examination_room.TabIndex = 1;
             this.Examination_room.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.Examination_room.Click += new System.EventHandler(this.Examination_room_Click_1);
             // 
             // bunifuImageButton1
             // 
@@ -269,7 +270,7 @@
             this.tableLayoutPanel1.Controls.Add(this.panel10, 1, 0);
             this.tableLayoutPanel1.Controls.Add(this.bunifuGradientPanel3, 0, 1);
             this.tableLayoutPanel1.Controls.Add(this.bunifuGradientPanel2, 1, 1);
-            this.tableLayoutPanel1.Location = new System.Drawing.Point(27, 3);
+            this.tableLayoutPanel1.Location = new System.Drawing.Point(1, 3);
             this.tableLayoutPanel1.Name = "tableLayoutPanel1";
             this.tableLayoutPanel1.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.tableLayoutPanel1.RowCount = 2;
@@ -283,17 +284,17 @@
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
-            this.tableLayoutPanel1.Size = new System.Drawing.Size(995, 691);
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(1029, 691);
             this.tableLayoutPanel1.TabIndex = 5;
             // 
             // panel11
             // 
             this.panel11.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.panel11.BackColor = System.Drawing.Color.White;
+            this.panel11.BackColor = System.Drawing.SystemColors.Control;
             this.panel11.Controls.Add(this.label17);
             this.panel11.Controls.Add(this.bunifuImageButton5);
             this.panel11.Controls.Add(this.label18);
-            this.panel11.Location = new System.Drawing.Point(24, 5);
+            this.panel11.Location = new System.Drawing.Point(41, 5);
             this.panel11.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.panel11.Name = "panel11";
             this.panel11.Size = new System.Drawing.Size(469, 89);
@@ -347,11 +348,11 @@
             // panel10
             // 
             this.panel10.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.panel10.BackColor = System.Drawing.Color.White;
+            this.panel10.BackColor = System.Drawing.SystemColors.Control;
             this.panel10.Controls.Add(this.label15);
             this.panel10.Controls.Add(this.bunifuImageButton4);
             this.panel10.Controls.Add(this.label16);
-            this.panel10.Location = new System.Drawing.Point(501, 5);
+            this.panel10.Location = new System.Drawing.Point(535, 5);
             this.panel10.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.panel10.Name = "panel10";
             this.panel10.Size = new System.Drawing.Size(490, 89);
@@ -409,7 +410,7 @@
             this.bunifuGradientPanel3.Location = new System.Drawing.Point(3, 134);
             this.bunifuGradientPanel3.Name = "bunifuGradientPanel3";
             this.bunifuGradientPanel3.Quality = 10;
-            this.bunifuGradientPanel3.Size = new System.Drawing.Size(491, 554);
+            this.bunifuGradientPanel3.Size = new System.Drawing.Size(508, 554);
             this.bunifuGradientPanel3.TabIndex = 6;
             // 
             // bunifuTextbox1
@@ -425,7 +426,7 @@
             this.bunifuTextbox1.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.bunifuTextbox1.Name = "bunifuTextbox1";
             this.bunifuTextbox1.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            this.bunifuTextbox1.Size = new System.Drawing.Size(493, 65);
+            this.bunifuTextbox1.Size = new System.Drawing.Size(510, 65);
             this.bunifuTextbox1.TabIndex = 2;
             this.bunifuTextbox1.text = "ابحث عن مريض.....";
             // 
@@ -434,7 +435,7 @@
             this.label2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.label2.BackColor = System.Drawing.Color.White;
             this.label2.Font = new System.Drawing.Font("Segoe UI", 20F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(186, 0);
+            this.label2.Location = new System.Drawing.Point(203, 0);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(305, 57);
             this.label2.TabIndex = 1;
@@ -463,10 +464,10 @@
             this.bunifuGradientPanel2.GradientBottomRight = System.Drawing.Color.White;
             this.bunifuGradientPanel2.GradientTopLeft = System.Drawing.Color.White;
             this.bunifuGradientPanel2.GradientTopRight = System.Drawing.Color.White;
-            this.bunifuGradientPanel2.Location = new System.Drawing.Point(500, 134);
+            this.bunifuGradientPanel2.Location = new System.Drawing.Point(517, 134);
             this.bunifuGradientPanel2.Name = "bunifuGradientPanel2";
             this.bunifuGradientPanel2.Quality = 10;
-            this.bunifuGradientPanel2.Size = new System.Drawing.Size(492, 554);
+            this.bunifuGradientPanel2.Size = new System.Drawing.Size(509, 554);
             this.bunifuGradientPanel2.TabIndex = 5;
             // 
             // cmbRisk
@@ -483,7 +484,7 @@
             "5"});
             this.cmbRisk.Location = new System.Drawing.Point(0, 410);
             this.cmbRisk.Name = "cmbRisk";
-            this.cmbRisk.Size = new System.Drawing.Size(279, 50);
+            this.cmbRisk.Size = new System.Drawing.Size(296, 50);
             this.cmbRisk.TabIndex = 12;
             // 
             // cmbBloodType
@@ -509,7 +510,7 @@
             this.txtAge.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.txtAge.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtAge.Font = new System.Drawing.Font("Alexandria", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtAge.Location = new System.Drawing.Point(270, 321);
+            this.txtAge.Location = new System.Drawing.Point(287, 321);
             this.txtAge.Multiline = true;
             this.txtAge.Name = "txtAge";
             this.txtAge.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
@@ -526,7 +527,7 @@
             this.txtNationalID.Multiline = true;
             this.txtNationalID.Name = "txtNationalID";
             this.txtNationalID.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            this.txtNationalID.Size = new System.Drawing.Size(486, 68);
+            this.txtNationalID.Size = new System.Drawing.Size(503, 68);
             this.txtNationalID.TabIndex = 9;
             // 
             // txtPatientName
@@ -539,7 +540,7 @@
             this.txtPatientName.Multiline = true;
             this.txtPatientName.Name = "txtPatientName";
             this.txtPatientName.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            this.txtPatientName.Size = new System.Drawing.Size(486, 64);
+            this.txtPatientName.Size = new System.Drawing.Size(503, 64);
             this.txtPatientName.TabIndex = 8;
             // 
             // bunifuThinButton23
@@ -565,7 +566,7 @@
             this.bunifuThinButton23.Location = new System.Drawing.Point(18, 470);
             this.bunifuThinButton23.Margin = new System.Windows.Forms.Padding(8, 7, 8, 7);
             this.bunifuThinButton23.Name = "bunifuThinButton23";
-            this.bunifuThinButton23.Size = new System.Drawing.Size(463, 77);
+            this.bunifuThinButton23.Size = new System.Drawing.Size(480, 77);
             this.bunifuThinButton23.TabIndex = 7;
             this.bunifuThinButton23.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
@@ -576,7 +577,7 @@
             this.bunifuCustomLabel5.AutoSize = true;
             this.bunifuCustomLabel5.BackColor = System.Drawing.Color.White;
             this.bunifuCustomLabel5.Font = new System.Drawing.Font("Cairo", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bunifuCustomLabel5.Location = new System.Drawing.Point(277, 410);
+            this.bunifuCustomLabel5.Location = new System.Drawing.Point(294, 410);
             this.bunifuCustomLabel5.Name = "bunifuCustomLabel5";
             this.bunifuCustomLabel5.Size = new System.Drawing.Size(218, 45);
             this.bunifuCustomLabel5.TabIndex = 6;
@@ -602,7 +603,7 @@
             this.bunifuCustomLabel3.AutoSize = true;
             this.bunifuCustomLabel3.BackColor = System.Drawing.Color.White;
             this.bunifuCustomLabel3.Font = new System.Drawing.Font("Cairo", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bunifuCustomLabel3.Location = new System.Drawing.Point(413, 330);
+            this.bunifuCustomLabel3.Location = new System.Drawing.Point(430, 330);
             this.bunifuCustomLabel3.Name = "bunifuCustomLabel3";
             this.bunifuCustomLabel3.Size = new System.Drawing.Size(82, 45);
             this.bunifuCustomLabel3.TabIndex = 4;
@@ -615,7 +616,7 @@
             this.bunifuCustomLabel2.AutoSize = true;
             this.bunifuCustomLabel2.BackColor = System.Drawing.Color.White;
             this.bunifuCustomLabel2.Font = new System.Drawing.Font("Cairo", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bunifuCustomLabel2.Location = new System.Drawing.Point(316, 186);
+            this.bunifuCustomLabel2.Location = new System.Drawing.Point(333, 186);
             this.bunifuCustomLabel2.Name = "bunifuCustomLabel2";
             this.bunifuCustomLabel2.Size = new System.Drawing.Size(173, 45);
             this.bunifuCustomLabel2.TabIndex = 3;
@@ -628,7 +629,7 @@
             this.bunifuCustomLabel1.AutoSize = true;
             this.bunifuCustomLabel1.BackColor = System.Drawing.Color.White;
             this.bunifuCustomLabel1.Font = new System.Drawing.Font("Cairo", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bunifuCustomLabel1.Location = new System.Drawing.Point(329, 71);
+            this.bunifuCustomLabel1.Location = new System.Drawing.Point(346, 71);
             this.bunifuCustomLabel1.Name = "bunifuCustomLabel1";
             this.bunifuCustomLabel1.Size = new System.Drawing.Size(161, 45);
             this.bunifuCustomLabel1.TabIndex = 1;
@@ -639,7 +640,7 @@
             this.label1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.label1.BackColor = System.Drawing.Color.White;
             this.label1.Font = new System.Drawing.Font("Segoe UI", 20F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(24, 0);
+            this.label1.Location = new System.Drawing.Point(41, 0);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(468, 57);
             this.label1.TabIndex = 0;
@@ -662,7 +663,7 @@
             this.bunifuGradientPanel4.Location = new System.Drawing.Point(1, 3);
             this.bunifuGradientPanel4.Name = "bunifuGradientPanel4";
             this.bunifuGradientPanel4.Quality = 10;
-            this.bunifuGradientPanel4.Size = new System.Drawing.Size(1031, 691);
+            this.bunifuGradientPanel4.Size = new System.Drawing.Size(1033, 691);
             this.bunifuGradientPanel4.TabIndex = 6;
             // 
             // tableLayoutPanel3
@@ -678,8 +679,8 @@
             this.tableLayoutPanel3.Name = "tableLayoutPanel3";
             this.tableLayoutPanel3.RowCount = 1;
             this.tableLayoutPanel3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tableLayoutPanel3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 406F));
-            this.tableLayoutPanel3.Size = new System.Drawing.Size(1032, 465);
+            this.tableLayoutPanel3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 465F));
+            this.tableLayoutPanel3.Size = new System.Drawing.Size(1034, 465);
             this.tableLayoutPanel3.TabIndex = 2;
             // 
             // dataGridView1
@@ -690,14 +691,14 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.dataGridView1.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dataGridView1.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(241)))), ((int)(((byte)(246)))));
-            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Cairo", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Cairo", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle3;
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dataGridView1.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.dataGridViewTextBoxColumn1,
@@ -713,7 +714,7 @@
             this.dataGridView1.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.dataGridView1.RowHeadersVisible = false;
             this.dataGridView1.RowHeadersWidth = 62;
-            this.dataGridView1.Size = new System.Drawing.Size(1024, 455);
+            this.dataGridView1.Size = new System.Drawing.Size(1026, 455);
             this.dataGridView1.TabIndex = 9;
             // 
             // dataGridViewTextBoxColumn1
@@ -778,7 +779,7 @@
             this.tableLayoutPanel2.Name = "tableLayoutPanel2";
             this.tableLayoutPanel2.RowCount = 1;
             this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tableLayoutPanel2.Size = new System.Drawing.Size(1031, 151);
+            this.tableLayoutPanel2.Size = new System.Drawing.Size(1033, 151);
             this.tableLayoutPanel2.TabIndex = 1;
             // 
             // bunifuThinButton24
@@ -812,7 +813,7 @@
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Cairo", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(78)))), ((int)(((byte)(79)))));
-            this.label4.Location = new System.Drawing.Point(701, 0);
+            this.label4.Location = new System.Drawing.Point(703, 0);
             this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(326, 90);
@@ -834,7 +835,7 @@
             this.tableLayoutPanel4.RowCount = 1;
             this.tableLayoutPanel4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 132F));
             this.tableLayoutPanel4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 132F));
-            this.tableLayoutPanel4.Size = new System.Drawing.Size(1032, 191);
+            this.tableLayoutPanel4.Size = new System.Drawing.Size(1034, 191);
             this.tableLayoutPanel4.TabIndex = 0;
             // 
             // panel1
@@ -843,7 +844,7 @@
             this.panel1.Controls.Add(this.label5);
             this.panel1.Controls.Add(this.bunifuImageButton2);
             this.panel1.Controls.Add(this.label6);
-            this.panel1.Location = new System.Drawing.Point(119, 5);
+            this.panel1.Location = new System.Drawing.Point(120, 5);
             this.panel1.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(393, 89);
@@ -869,7 +870,7 @@
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.bunifuImageButton2.BackColor = System.Drawing.Color.Transparent;
-            this.bunifuImageButton2.Image = ((System.Drawing.Image)(resources.GetObject("bunifuImageButton2.Image")));
+            this.bunifuImageButton2.Image = global::ER_management.Properties.Resources.siren;
             this.bunifuImageButton2.ImageActive = null;
             this.bunifuImageButton2.Location = new System.Drawing.Point(310, 12);
             this.bunifuImageButton2.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
@@ -900,7 +901,7 @@
             this.panel2.Controls.Add(this.label7);
             this.panel2.Controls.Add(this.bunifuImageButton3);
             this.panel2.Controls.Add(this.label8);
-            this.panel2.Location = new System.Drawing.Point(539, 5);
+            this.panel2.Location = new System.Drawing.Point(541, 5);
             this.panel2.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(489, 89);
@@ -920,7 +921,7 @@
             // bunifuImageButton3
             // 
             this.bunifuImageButton3.BackColor = System.Drawing.Color.Transparent;
-            this.bunifuImageButton3.Image = ((System.Drawing.Image)(resources.GetObject("bunifuImageButton3.Image")));
+            this.bunifuImageButton3.Image = global::ER_management.Properties.Resources.surgery_room;
             this.bunifuImageButton3.ImageActive = null;
             this.bunifuImageButton3.Location = new System.Drawing.Point(380, 5);
             this.bunifuImageButton3.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
@@ -947,9 +948,9 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1274, 697);
-            this.Controls.Add(this.bunifuGradientPanel4);
             this.Controls.Add(this.tableLayoutPanel1);
             this.Controls.Add(this.bunifuGradientPanel1);
+            this.Controls.Add(this.bunifuGradientPanel4);
             this.Name = "ReceptionForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "ReceptionForm";
