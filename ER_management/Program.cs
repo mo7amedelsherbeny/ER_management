@@ -16,7 +16,7 @@ namespace ER_management
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new user_interface());
+            Application.Run(new ReceptionForm());
         }
     }
 }
