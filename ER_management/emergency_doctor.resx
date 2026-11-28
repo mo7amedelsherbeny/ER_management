@@ -173,19 +173,19 @@
   </data>
   <data name="bunifuThinButton22.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
-        iVBORw0KGgoAAAANSUhEUgAAAg0AAAA2CAYAAABEOqrTAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        wgAADsIBFShKgAAAAnNJREFUeF7t3CFsEwEYhuEp5CRuEjmJROIImE2A2cQwGwkYMDOAnNsEBDkDWVLT
-        mZlNULPKJTNVDUkNM8MsWaqO/Ndcs7sr49ft8yZPsuwutffletelQpIkKdFS8x+SJEmzMhokSVIqo0GS
-        JKUyGiRJUiqjQZIkpUqNhsFoVPy8vCwOT8+Kz99/AABzIq7tcY2/GA6bl/9W946Gg+5xsbq9Uzx4/gIA
-        mHOPtl6XQ+J2PG5OgrKZoyHuLDx5/6H1YQDA/IsbBv3BoDkP2qMhblMsr623PgAAWCx7nU5tI9RGQ9xh
-        MBgAgEo87zBzNPhKAgC4a2Vjs/hzc1MfDfHQY/NEAICt/f36aIgnJpsnAQDEowtxt6EcDfFuZvMEAIBK
-        97w/GQ1HvV7rIABAJd6kKEeD5xkAgPvEjz6VoyH+aB4EAKgYDQBAitEAAKQYDQBAitEAAKQYDQBAitEA
-        AKQYDQBAitEAAKQYDQBAitEAAKQYDQBAitEAAKQYDQBAitEAAKQYDQBAitEAAKQYDQBAitEAAKQYDQBA
-        itEAAKRMR8Nep9M6CABQmY6Gw9Oz1kEAgMp0NPQHg9ZBAIDKUa83GQ2343Hx8OWr1gkAAOHX1dVkNERv
-        vnxtnQAA8Pjtu3IrTEfD7+vrYmVjs3UiALC4ltfWi4vhsD4aou55v3UyALC44g3LqtpoiHxNAQCEZx8/
-        1TZCazRE8QqmByMBYDHFVxJ37zBUzRwNUTzj8HR3t/VBAMD8Wt3eKX+KYVb/HA1V8YrFt5OT8kcdAID5
-        dNA9LgajUXMG1PrvaJAkSYqMBkmSlMpokCRJqYwGSZKUymiQJEmp/gKrB1Wi23WgqgAAAABJRU5ErkJg
-        gg==
+        iVBORw0KGgoAAAANSUhEUgAAAg0AAAA2CAYAAABEOqrTAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJzSURBVHhe7dwhbBMBGIbhKeQkbhI5iUTiCJhNgNnEMBsJ
+        GDAzgJzbBAQ5A1lS05mZTVCzyiUzVQ1JDTPDLFmqjvzXXLO7K+PX7fMmT7LsLrX35XrXpUKSJCnRUvMf
+        kiRJszIaJElSKqNBkiSlMhokSVIqo0GSJKVKjYbBaFT8vLwsDk/Pis/ffwAAcyKu7XGNvxgOm5f/VveO
+        hoPucbG6vVM8eP4CAJhzj7Zel0PidjxuToKymaMh7iw8ef+h9WEAwPyLGwb9waA5D9qjIW5TLK+ttz4A
+        AFgse51ObSPURkPcYTAYAIBKPO8wczT4SgIAuGtlY7P4c3NTHw3x0GPzRACArf39+miIJyabJwEAxKML
+        cbehHA3xbmbzBACASve8PxkNR71e6yAAQCXepChHg+cZAID7xI8+laMh/mgeBACoGA0AQIrRAACkGA0A
+        QIrRAACkGA0AQIrRAACkGA0AQIrRAACkGA0AQIrRAACkGA0AQIrRAACkGA0AQIrRAACkGA0AQIrRAACk
+        GA0AQIrRAACkGA0AQIrRAACkTEfDXqfTOggAUJmOhsPTs9ZBAIDKdDT0B4PWQQCAylGvNxkNt+Nx8fDl
+        q9YJAADh19XVZDREb758bZ0AAPD47btyK0xHw+/r62JlY7N1IgCwuJbX1ouL4bA+GqLueb91MgCwuOIN
+        y6raaIh8TQEAhGcfP9U2Qms0RPEKpgcjAWAxxVcSd+8wVM0cDVE84/B0d7f1QQDA/Frd3il/imFW/xwN
+        VfGKxbeTk/JHHQCA+XTQPS4Go1FzBtT672iQJEmKjAZJkpTKaJAkSamMBkmSlMpokCRJqf4CqwdVott1
+        oKoAAAAASUVORK5CYII=
 </value>
   </data>
   <data name="bunifuGradientPanel2.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
@@ -229,4 +229,10 @@
         1L9qz51G/xxHkiRJJWUcSZIkhYwjSZKkkHEkSZIUMo4kSZJCvwF2Xu7HJy6N4wAAAABJRU5ErkJggg==
 </value>
   </data>
+  <metadata name="bunifuElipse1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <metadata name="bunifuElipse2.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>142, 17</value>
+  </metadata>
 </root>

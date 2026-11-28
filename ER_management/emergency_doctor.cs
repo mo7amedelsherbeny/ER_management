@@ -9,6 +9,7 @@ using System.Linq.Expressions;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Data.SqlClient;
 
 namespace ER_management
 {
@@ -79,21 +80,14 @@ namespace ER_management
             {
                 this.Close();
             }
+      
         }
 
         private void bunifuThinButton21_Click_1(object sender, EventArgs e)
         {
             user_interface login = new user_interface();
             emergency_doctor emergency_doctor = new emergency_doctor();
-            login.Shown += (s, args) =>
-            {
-                if (login.Visible && emergency_doctor.Visible == true)
-                {
-                    this.Close();
-                }
-            };
-            login.Show();
-
+            
         }
 
         private void label2_Click(object sender, EventArgs e)
@@ -135,6 +129,11 @@ namespace ER_management
         }
 
         private void panel8_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void tableLayoutPanel1_Paint(object sender, PaintEventArgs e)
         {
 
         }
