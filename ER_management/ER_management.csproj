@@ -52,12 +52,17 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="DataStructures\CustomStack.cs" />
+    <Compile Include="DataStructures\LinkedQueue.cs" />
+    <Compile Include="DataStructures\PatientArchive.cs" />
+    <Compile Include="DataStructures\StablePriorityQueue.cs" />
     <Compile Include="emergency_doctor.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="emergency_doctor.Designer.cs">
       <DependentUpon>emergency_doctor.cs</DependentUpon>
     </Compile>
+    <Compile Include="Patient.cs" />
     <Compile Include="pharmacy.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -69,6 +74,12 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <Compile Include="ReceptionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReceptionForm.Designer.cs">
+      <DependentUpon>ReceptionForm.cs</DependentUpon>
+    </Compile>
     <Compile Include="user_interface.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -77,11 +88,16 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="user_veriy.cs" />
     <EmbeddedResource Include="emergency_doctor.resx">
       <DependentUpon>emergency_doctor.cs</DependentUpon>
+      <SubType>Designer</SubType>
     </EmbeddedResource>
     <EmbeddedResource Include="pharmacy.resx">
       <DependentUpon>pharmacy.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReceptionForm.resx">
+      <DependentUpon>ReceptionForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="user_interface.resx">
       <DependentUpon>user_interface.cs</DependentUpon>
@@ -134,5 +150,12 @@
   <ItemGroup>
     <None Include="Resources\logout.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\waiting_queue_people_exchange.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\medicine_pills.png" />
+  </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

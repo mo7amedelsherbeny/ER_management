@@ -1,78 +1,76 @@
 ﻿using System;
-using System.Data;
-using System.Data.SqlClient;
 using System.Windows.Forms;
-using System.IO; 
-
 namespace ER_management
 {
     public partial class user_interface : Form
     {
-          
+        public enum UserRole
+        {
+            reception,
+            doctor,
+            pharmacy
+        }
         public user_interface()
         {
             InitializeComponent();
             hide_password.Visible = true;
             show_password.Visible = false;
-
-            this.Load += user_interface_Load;
-            bunifuCustomTextbox1.KeyDown += bunifuCustomTextbox1_KeyDown;
         }
-        test t = new test();
         private void user_interface_Load(object sender, EventArgs e)
         {
-            t.printtest();
-        }
+            username_combobox.DataSource = Enum.GetValues(typeof(UserRole));
+            string last = Properties.Settings.Default.LastUsername;
 
-
-        private void LoadUsers()
-        {
- 
-        }
-
-        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
-        {
-        }
-
-        private void comboBox1_Enter(object sender, EventArgs e)
-        {
-            if (comboBox1.Text == "اختر  الموظف")
+            if (!string.IsNullOrEmpty(last))
             {
-                comboBox1.Text = "";
+                username_combobox.Text = last;
+            }
+            username_combobox.Focus();
+        }
+        private void username_combobox_Enter(object sender, EventArgs e)
+        {
+            if (username_combobox.Text == "اختر  الموظف")
+            {
+                username_combobox.Text = "";
             }
         }
-
-        private void comboBox1_Leave(object sender, EventArgs e)
+        private void username_combobox_Leave(object sender, EventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(comboBox1.Text))
+            if (username_combobox.Text == "")
             {
-                comboBox1.Text = "اختر  الموظف";
+                username_combobox.Text = "اختر  الموظف";
             }
         }
-
         private void bunifuCustomTextbox1_Enter(object sender, EventArgs e)
         {
-            if (bunifuCustomTextbox1.Text == "اكتب الرقم السري")
+            if (txtPassword.Text == "اكتب الرقم السري")
             {
-                bunifuCustomTextbox1.Text = "";
-                bunifuCustomTextbox1.PasswordChar = '*';
+                txtPassword.Focus();
+                txtPassword.Text = "";
+                txtPassword.PasswordChar = '*';
             }
-            else if (!string.IsNullOrEmpty(bunifuCustomTextbox1.Text) && !show_password.Visible)
+            else if (!string.IsNullOrEmpty(txtPassword.Text) && !show_password.Visible)
             {
-                bunifuCustomTextbox1.PasswordChar = '*';
+                txtPassword.PasswordChar = '*';
             }
         }
-
         private void bunifuCustomTextbox1_Leave(object sender, EventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(bunifuCustomTextbox1.Text))
+            if (string.IsNullOrWhiteSpace(txtPassword.Text))
             {
-                bunifuCustomTextbox1.Text = "اكتب الرقم السري";
-                bunifuCustomTextbox1.PasswordChar = '\0';
+                txtPassword.Text = "اكتب الرقم السري";
+                txtPassword.PasswordChar = '\0';
             }
         }
-
-        private void bunifuCustomTextbox1_KeyDown(object sender, KeyEventArgs e)
+        private void username_combobox_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Enter)
+            {
+                e.SuppressKeyPress = true;
+                txtPassword.Focus();
+            }
+        }
+        private void txtPassword_KeyDown(object sender, KeyEventArgs e)
         {
             if (e.KeyCode == Keys.Enter)
             {
@@ -80,49 +78,75 @@ namespace ER_management
                 button_Login_Click(this, EventArgs.Empty);
             }
         }
+        private void hide_password_Click(object sender, EventArgs e)
+        {
+            txtPassword.PasswordChar = '\0';
+            hide_password.Visible = false;
+            show_password.Visible = true;
+        }
+        private void show_password_Click(object sender, EventArgs e)
+        {
+            if (txtPassword.Text != "اكتب الرقم السري")
+            {
+                txtPassword.PasswordChar = '*';
+            }
+            show_password.Visible = false;
+            hide_password.Visible = true;
+        }
 
         private void button_Login_Click(object sender, EventArgs e)
         {
-            if (comboBox1.SelectedValue == null || comboBox1.Text == "اختر  الموظف")
+            string user = username_combobox.Text.Trim();
+            string pass = txtPassword.Text == "اكتب الرقم السري" ? "" : txtPassword.Text.Trim();
+            string targetForm;
+            bool isValid = user_verify.VerifyUser(user, pass, out targetForm);
+            if (!isValid)
             {
-                MessageBox.Show("اختر الموظف أولاً");
+                MessageBox.Show("اسم المستخدم أو كلمة المرور غير صحيحة", "خطأ", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
+            Properties.Settings.Default.LastUsername = user;
+            Properties.Settings.Default.Save();
 
+            if (targetForm == "doctor") OpenScreen(new emergency_doctor());
+            else if (targetForm == "reception") OpenScreen(new ReceptionForm());
+            else if (targetForm == "pharmacy") OpenScreen(new pharmacy());
+            else MessageBox.Show("اسم الشاشة غير معروف لهذا المستخدم", "تنبيه", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+        }
+
+        private void OpenScreen(Form screen)
+        {
+            screen.FormClosed += (s, args) =>
+            {
+                if (screen.DialogResult == DialogResult.Retry)
+                {
+                    ResetPassword();
+                    this.Show();
+                    username_combobox.Focus();
+                }
+                else if (args.CloseReason != CloseReason.ApplicationExitCall)
+                {
+                    Application.Exit();
+                }
+            };
+            screen.Show();
+            this.Hide();
+        }
+
+        private void ResetPassword()
+        {
+            txtPassword.PasswordChar = '\0';
+            txtPassword.Text = "اكتب الرقم السري";
+            show_password.Visible = false;
+            hide_password.Visible = true;
         }
 
         private void button_Logout_Click(object sender, EventArgs e)
         {
             if (MessageBox.Show("هل تريد تسجيل الخروج؟", "تسجيل الخروج", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
             {
-                this.Close();
+                Application.Exit();
             }
-        }
-
-        private void hide_password_Click(object sender, EventArgs e)
-        {
-            bunifuCustomTextbox1.PasswordChar = '\0';
-            hide_password.Visible = false;
-            show_password.Visible = true;
-        }
-
-        private void show_password_Click(object sender, EventArgs e)
-        {
-            if (bunifuCustomTextbox1.Text != "اكتب الرقم السري")
-            {
-                bunifuCustomTextbox1.PasswordChar = '*';
-            }
-            show_password.Visible = false;
-            hide_password.Visible = true;
-        }
-
-        private void comboBox1_KeyPress(object sender, KeyPressEventArgs e)
-        {
-        }
-
-        private void bunifuCustomTextbox1_TextChanged(object sender, EventArgs e)
-        {
-
         }
     }
 }

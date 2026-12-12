@@ -1,0 +1,6 @@
+﻿# User Data Format: ID,Full_Name,Username,Role,Password,LastLoginDate
+# Structure: [StaffID] [Name] [Username] [Role] [Password] [Status]
+
+101,د. أحمد محمد علي,ahmed,دكتور الطوارئ,pas123,Active
+102,سارة محمود حسن,sara,موظف استقبال,acc456,Active
+103,خالد عمر سعيد,khaled,الصيدلية,med789,Active
